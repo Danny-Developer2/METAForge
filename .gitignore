@@ -1,0 +1,58 @@
+# =====================================================================
+# METAForge — .gitignore
+# Earthy para subir a GitHub.
+# No se sube: entorno virtual, logs, archivos generados, artefactos
+# de pruebas. Se sube: código, documentación, samples (demonstration),
+# y ficheros de configuración.
+# =====================================================================
+
+# --- Python ---------------------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+ENV/
+env/
+
+# --- Pruebas y cobertura ---------------------------------------------
+.pytest_cache/
+htmlcov/
+.coverage
+coverage.xml
+*.cover
+.tox/
+.nox/
+
+# --- Distribución / pubblicación -------------------------------------
+*.tar.gz
+*.whl
+
+# --- Logs ------------------------------------------------------------
+*.log
+METAForge.log
+
+# --- Editores y sistemas operativos -----------------------------------
+.DS_Store
+*.swp
+*~
+.thumbs.db
+
+# --- Archivos generados por METAForge (edición) -----------------------
+# Cualquier copia que escriba la herramienta. Ajusta según tus necesidades.
+*.mod
+*.qa.docx
+*.clone.docx
+*.modified.*
+
+# --- Ejemplos de configuración (si llegasen a existir) ------------------
+#config.local.yaml
+#credentials.json
+
+# --- Ficheros que NO se deberían subir (opcional, búscala y elimina) ---
+# .hermes/
+# .aws/
